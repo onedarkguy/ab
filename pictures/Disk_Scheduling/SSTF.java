@@ -1,5 +1,3 @@
-package Disk_Scheduling;
-
 // Java program for implementation of 
 // SSTF disk scheduling
 class node {

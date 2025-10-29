@@ -1,5 +1,3 @@
-package Disk_Scheduling;
-
 // Java program to demonstrate
 // C-SCAN Disk Scheduling algorithm
 import java.util.*;

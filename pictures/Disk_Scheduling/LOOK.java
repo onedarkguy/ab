@@ -1,4 +1,3 @@
-package Disk_Scheduling;
 
 // Java program to demonstrate
 // LOOK Disk Scheduling algorithm

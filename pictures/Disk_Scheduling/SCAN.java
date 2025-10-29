@@ -1,4 +1,3 @@
-package Disk_Scheduling;
 
 // Java program to demonstrate
 // SCAN Disk Scheduling algorithm

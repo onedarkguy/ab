@@ -1,5 +1,3 @@
-package Disk_Scheduling;
-
 // Java implementation of the approach 
 import java.util.*;
 

@@ -1,5 +1,3 @@
-package Disk_Scheduling;
-
 // Java program to demonstrate
 // FCFS Disk Scheduling algorithm
 public class FCFS {
